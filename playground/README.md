@@ -18,3 +18,5 @@ With the MSVC benchmark executable this case produced 34,343 comparisons and 4,2
 [Pair-layer cache layout experiment](layout/) includes its native benchmark, data and exhaustive layout checker.
 
 [Rust sorting experiments](rust-sorting/) cover fixed schedules, per-pass kernels, exact two-pass calibration and two ipnsort patches.
+
+[Checkpoint-preserving partition composition](checkpoint-composition/) implements nested and crossing partitions and a Shell hybrid. The trace checker compares actual checkpoints and counts primary array assignments.
